@@ -1,0 +1,5 @@
+[jumpCritBlock]
+    attackRadius = 3
+    attackIntervalSeconds = 2.0
+    particlesEnabled = true
+    redstoneOnly = true

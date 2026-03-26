@@ -1,0 +1,12 @@
+CC0 1.0 Universal
+
+To the extent possible under law, the author(s) have dedicated all copyright and related and neighboring rights to this project to the public domain worldwide.
+
+You may copy, modify, distribute, use, sell, publish, sublicense, include in modpacks, reupload, fork, remix, or otherwise do anything you want with this project, for any purpose, without asking permission.
+
+This dedication applies to the source code, compiled jars, assets, textures, data files, and documentation included in this project, unless a file explicitly states otherwise.
+
+The project is provided "as is", without warranty of any kind, express or implied.
+
+For more information about CC0, see:
+https://creativecommons.org/publicdomain/zero/1.0/
